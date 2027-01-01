@@ -1,7 +1,7 @@
 
 
 import React from "react";
-import tokoraLogo from "./assets/tokora logo.png";
+import tokoralogo from "./assets/tokora-logo.png";
 import {
   LayoutDashboard,
   MessageCircle,
@@ -66,8 +66,8 @@ function Sidebar() {
       {/* TOKORA LOGO */}
       <div className="brand">
         <img
-          src={tokoraLogo}
-          alt="tokora Logo"
+          src={tokoralogo}
+          alt="Tokora logo"
           className="brand-image"
         />
       </div>
