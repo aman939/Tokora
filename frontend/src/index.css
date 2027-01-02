@@ -1,16 +1,25 @@
 
-html {
-  scroll-behavior: smooth;
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: "Inter", sans-serif;
+  color: #f5f5ff;
+  background: #080918;
 }
 
 body {
-  margin: 0;
   min-width: 320px;
+  min-height: 100vh;
 }
 
 button,
 input,
-textarea,
 select {
   font: inherit;
 }

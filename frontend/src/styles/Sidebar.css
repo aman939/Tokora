@@ -1,0 +1,92 @@
+.sidebar {
+  width: 263px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #0d0e22;
+  border-right: 1px solid #242542;
+  display: flex;
+  flex-direction: column;
+  padding: 15px 16px;
+  z-index: 10;
+}
+
+.brand {
+  height: 125px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #242542;
+  margin-bottom: 28px;
+}
+
+.brand-logo {
+  width: 220px;
+  height: 115px;
+  object-fit: contain;
+}
+
+.navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nav-item {
+  height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 0 15px;
+  border: none;
+  border-radius: 11px;
+  background: transparent;
+  color: #b7b8d6;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background: linear-gradient(110deg, #5425d9, #291477);
+  color: white;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+.profile {
+  padding: 19px 5px;
+  border-top: 1px solid #272741;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7b42f6, #179cf4);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+
+.profile-info strong {
+  font-size: 12px;
+}
+
+.profile-info small {
+  font-size: 10px;
+  color: #aaa9c5;
+}
