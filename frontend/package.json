@@ -10,7 +10,12 @@
     "preview": "vite preview"
   },
   "dependencies": {
+<<<<<<< HEAD
     "lucide-react": "^1.98.0",
+=======
+    "lottie-web": "^5.13.0",
+    "lucide-react": "^1.97.0",
+>>>>>>> 29b614bc2f84d5e0853c7f802222b0e905b12fa4
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "recharts": "^3.11.3"
