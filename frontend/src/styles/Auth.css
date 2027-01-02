@@ -1,4 +1,8 @@
 
+/* =================================
+   TOKORA AUTHENTICATION PAGE
+================================= */
+
 .auth-page {
   min-height: 100vh;
   width: 100%;
@@ -11,6 +15,8 @@
   overflow: hidden;
   color: #fff;
 }
+
+/* Background glow */
 
 .auth-glow {
   position: absolute;
@@ -34,6 +40,8 @@
   right: -100px;
 }
 
+/* Main container */
+
 .auth-container {
   width: 100%;
   max-width: 460px;
@@ -41,23 +49,28 @@
   z-index: 1;
 }
 
+/* =================================
+   TOKORA LOGO - LARGE SIZE
+================================= */
+
 .auth-brand {
   text-align: center;
-  margin-bottom: 25px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .auth-brand img {
-  width: 190px;
-  height: 110px;
+  width: 300px;
+  height: 175px;
   object-fit: contain;
+  display: block;
 }
 
-.auth-brand p {
-  color: #aaaac7;
-  font-size: 13px;
-  letter-spacing: 2px;
-  margin-top: 5px;
-}
+/* =================================
+   LOGIN CARD
+================================= */
 
 .auth-card {
   width: 100%;
@@ -67,6 +80,8 @@
   padding: 35px;
   box-shadow: 0 20px 70px rgba(0, 0, 0, 0.35);
 }
+
+/* Heading */
 
 .auth-heading {
   text-align: center;
@@ -96,6 +111,10 @@
   font-size: 13px;
   line-height: 1.6;
 }
+
+/* =================================
+   INPUT FIELDS
+================================= */
 
 .auth-input-group {
   margin-bottom: 20px;
@@ -141,6 +160,8 @@
   color: #777895;
 }
 
+/* Password visibility */
+
 .password-toggle {
   display: flex;
   align-items: center;
@@ -149,6 +170,10 @@
   color: #9293b5;
   cursor: pointer;
 }
+
+/* =================================
+   REMEMBER ME AND FORGOT PASSWORD
+================================= */
 
 .auth-options {
   display: flex;
@@ -179,6 +204,10 @@
   cursor: pointer;
 }
 
+/* =================================
+   LOGIN BUTTON
+================================= */
+
 .auth-submit {
   width: 100%;
   height: 51px;
@@ -200,6 +229,10 @@
   transform: translateY(-2px);
   box-shadow: 0 8px 25px rgba(112, 53, 245, 0.3);
 }
+
+/* =================================
+   GOOGLE LOGIN
+================================= */
 
 .auth-divider {
   display: flex;
@@ -238,6 +271,10 @@
   height: 19px;
 }
 
+/* =================================
+   SIGNUP LINK
+================================= */
+
 .auth-switch {
   margin-top: 25px;
   text-align: center;
@@ -254,12 +291,20 @@
   cursor: pointer;
 }
 
+/* =================================
+   FOOTER
+================================= */
+
 .auth-footer {
   text-align: center;
   margin-top: 22px;
   color: #777895;
   font-size: 11px;
 }
+
+/* =================================
+   SIGNUP PAGE
+================================= */
 
 .signup-card {
   padding-top: 28px;
@@ -288,7 +333,16 @@
   margin-top: 3px;
 }
 
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
 @media (max-width: 500px) {
+
+  .auth-page {
+    padding: 25px 15px;
+  }
+
   .auth-card {
     padding: 25px 20px;
   }
@@ -298,6 +352,8 @@
   }
 
   .auth-brand img {
-    width: 160px;
+    width: 240px;
+    height: 140px;
   }
+
 }

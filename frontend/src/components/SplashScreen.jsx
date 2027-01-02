@@ -9,6 +9,8 @@ function SplashScreen({ onComplete }) {
   const animationContainer = useRef(null);
 
   useEffect(() => {
+    if (!animationContainer.current) return;
+
     const animation = lottie.loadAnimation({
       container: animationContainer.current,
       renderer: "svg",
@@ -17,9 +19,12 @@ function SplashScreen({ onComplete }) {
       animationData: tokoraAnimation,
     });
 
+    // Open login page when animation finishes
     animation.addEventListener("complete", onComplete);
 
-    return () => animation.destroy();
+    return () => {
+      animation.destroy();
+    };
   }, [onComplete]);
 
   return (
